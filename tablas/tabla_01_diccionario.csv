@@ -1,0 +1,17 @@
+,nombre_original,descripcion,tipo,unidad_o_escala,rol,tipo_en_pandas
+sexo_masculino,male,"Sexo del participante (en la base original 1 = hombre, 2 = mujer; recodificado a 1/0)",Cualitativa nominal (binaria),"1 = hombre, 0 = mujer",Predictora,int64
+edad,age,Edad al momento del examen,Cuantitativa continua,Años cumplidos (32–70),Predictora,int64
+educacion,education,Nivel educativo alcanzado,Cualitativa ordinal,1 = 0 a 11 años de estudio; 2 = secundaria completa o GED; 3 = estudios superiores incompletos o formación técnica; 4 = título universitario o más,Predictora,float64
+fumador_actual,currentSmoker,Fuma cigarrillos al momento del examen,Cualitativa nominal (binaria),"0 = no, 1 = sí",Predictora,int64
+cigarrillos_dia,cigsPerDay,Cigarrillos fumados al día (0 en no fumadores),Cuantitativa discreta,Cigarrillos/día,Predictora,float64
+medicamento_presion,BPMeds,Usa medicamentos antihipertensivos al momento del examen,Cualitativa nominal (binaria),"0 = no, 1 = sí",Predictora,float64
+acv_previo,prevalentStroke,Antecedente de accidente cerebrovascular,Cualitativa nominal (binaria),"0 = no, 1 = sí",Predictora,int64
+hipertension,prevalentHyp,"Hipertensión prevalente: en tratamiento, o con PAS ≥ 140 o PAD ≥ 90 mmHg en un segundo examen",Cualitativa nominal (binaria),"0 = no, 1 = sí",Predictora,int64
+diabetes,diabetes,Diabetes: en tratamiento o con glucosa casual ≥ 200 mg/dL,Cualitativa nominal (binaria),"0 = no, 1 = sí",Predictora,int64
+colesterol_total,totChol,Colesterol total en sangre (sérico),Cuantitativa continua,mg/dL,Predictora,float64
+presion_sistolica,sysBP,Presión sistólica (promedio de las dos últimas de tres mediciones),Cuantitativa continua,mmHg,Predictora,float64
+presion_diastolica,diaBP,Presión diastólica (promedio de las dos últimas de tres mediciones),Cuantitativa continua,mmHg,Predictora,float64
+imc,BMI,Índice de masa corporal: peso / talla²,Cuantitativa continua,kg/m²,Predictora,float64
+frecuencia_cardiaca,heartRate,Frecuencia cardíaca (ventricular),Cuantitativa discreta,Latidos/min,Predictora,float64
+glucosa,glucose,Glucosa en sangre medida sin ayuno (casual),Cuantitativa continua,mg/dL,Predictora,float64
+chd_10_anios,TenYearCHD,Desarrolló enfermedad coronaria en los 10 años siguientes al examen,Cualitativa nominal (binaria),"0 = no, 1 = sí",Respuesta,int64
