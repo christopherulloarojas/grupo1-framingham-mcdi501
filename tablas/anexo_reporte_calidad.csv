@@ -1,0 +1,17 @@
+,tipo,datos_validos,porcentaje_faltante,valores_unicos,minimo,maximo
+sexo_masculino,Cualitativa nominal (binaria),4238,0.0,2,0.0,1.0
+edad,Cuantitativa continua,4238,0.0,39,32.0,70.0
+educacion,Cualitativa ordinal,4133,2.4775837659273243,4,1.0,4.0
+fumador_actual,Cualitativa nominal (binaria),4238,0.0,2,0.0,1.0
+cigarrillos_dia,Cuantitativa discreta,4209,0.684285040113261,33,0.0,70.0
+medicamento_presion,Cualitativa nominal (binaria),4185,1.2505899008966492,2,0.0,1.0
+acv_previo,Cualitativa nominal (binaria),4238,0.0,2,0.0,1.0
+hipertension,Cualitativa nominal (binaria),4238,0.0,2,0.0,1.0
+diabetes,Cualitativa nominal (binaria),4238,0.0,2,0.0,1.0
+colesterol_total,Cuantitativa continua,4188,1.1798017932987257,248,107.0,696.0
+presion_sistolica,Cuantitativa continua,4238,0.0,234,83.5,295.0
+presion_diastolica,Cuantitativa continua,4238,0.0,146,48.0,142.5
+imc,Cuantitativa continua,4219,0.4483246814535158,1363,15.54,56.8
+frecuencia_cardiaca,Cuantitativa discreta,4237,0.023596035865974516,73,44.0,143.0
+glucosa,Cuantitativa continua,3850,9.155261915998112,143,40.0,394.0
+chd_10_anios,Cualitativa nominal (binaria),4238,0.0,2,0.0,1.0
