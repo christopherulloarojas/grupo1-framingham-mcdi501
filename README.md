@@ -33,7 +33,7 @@ base docente del NHLBI.
 ├── figuras/                            # figuras generadas por el notebook (informe y anexos)
 ├── tablas/                             # tablas generadas por el notebook (CSV)
 ├── informe/
-│   └── Sumativa1_Grupo_Framingham      # informe técnico (.docx y .pdf)
+│   └── Sumativa1_Grupo_Framingham.pdf  # informe técnico (PDF)
 ├── Sumativa1_Framingham_Codigo.ipynb   # notebook con el análisis completo
 ├── requirements.txt
 └── README.md
