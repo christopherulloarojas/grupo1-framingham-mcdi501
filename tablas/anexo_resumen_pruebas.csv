@@ -1,4 +1,4 @@
 ,prueba,procedimiento,estadistico,valor_p,tamano_efecto,decision
-0,1. Presión sistólica vs CHD,t de Welch,12.015100860431446,1.2096163396951802e-30,d = 0.62,Se rechaza H0
+0,1. Presión sistólica vs CHD,t de Welch,12.015100860431446,1.2096163396951795e-30,d = 0.62,Se rechaza H0
 1,2. Hipertensión vs CHD,χ² de independencia,132.61099703660688,1.0998229381834027e-30,OR = 2.68; V = 0.18,Se rechaza H0
 2,Complemento. Tabaquismo vs CHD,χ² de independencia,1.497705652757576,0.2210247224594497,OR crudo = 1.11; OR ajustado por edad = 1.47,No se rechaza H0
