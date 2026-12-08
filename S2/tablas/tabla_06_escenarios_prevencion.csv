@@ -1,0 +1,4 @@
+escenario,prevalencia,casos_media,casos_ic_inferior,casos_ic_superior,evitables_media,evitables_ic_inferior,evitables_ic_superior,probabilidad_supera_170
+"Base S1 (31,1 %)",0.31052383199622463,151.8642,130.0,174.0,0.0,0.0,0.0,0.0519
+Prevalencia 25 %,0.25,143.5255,123.0,165.0,8.3387,3.0,14.0,0.0083
+Prevalencia 20 %,0.2,136.649,116.0,158.0,15.2152,8.0,23.0,0.001
