@@ -47,7 +47,7 @@ base docente del NHLBI. El archivo está en `data/` y lo usan los cuadernos de a
 │   │   ├── resultados_validados_S2.csv     # reporte de resultados validados para la S3
 │   │   └── resultados_validados_S2.md      # el mismo reporte con recomendaciones, legible en GitHub
 │   └── informe/
-│       └── Sumativa2_Grupo_Framingham.pdf  # informe técnico de la S2
+│       └── Sumativa2_Grupo_Framingham.pdf  # informe técnico de la S2 
 ├── requirements.txt
 └── README.md
 ```
@@ -70,7 +70,7 @@ ejecutarla primero y luego la S2.
 
 `requirements.txt` fija las versiones exactas con las que se ejecutaron los cuadernos, compatibles con Python 3.10 a
 3.13. Ambos usan la semilla 42, por lo que cualquier ejecución entrega las mismas cifras. El cuaderno de la S1 tarda
-unos segundos y el de la S2 menos de un minuto.
+unos segundos y el de la S2 tarda menos de un minuto.
 
 ## Sumativa 1
 
