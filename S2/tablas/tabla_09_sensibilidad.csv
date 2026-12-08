@@ -1,0 +1,13 @@
+resultado,version,valor,cambio_porcentual_vs_s1
+Diferencia de presión (mmHg),S1 (todos los datos),13.28517724502882,0.0
+Diferencia de presión (mmHg),Sin atípicos de Tukey,9.668872254858627,-27.220600248471495
+d de Cohen de la presión,S1 (todos los datos),0.6173898104017582,0.0
+d de Cohen de la presión,Sin atípicos de Tukey,0.5239466958792045,-15.135188975948088
+OR de hipertensión,S1 (crudo),2.676043640412616,0.0
+OR de hipertensión,Ajustado por edad,2.0008694187035263,-25.230314315987222
+OR de tabaco,S1 (crudo),1.1145176574987539,0.0
+OR de tabaco,Ajustado por edad,1.4686197680657151,31.771781109475803
+r de glucosa y CHD,S1 (Pearson),0.12554400159795925,0.0
+r de glucosa y CHD,Sin diabéticos,0.040105123158531444,-68.05492683994281
+Media de glucosa (mg/dL),S1 (media),81.96675324675324,0.0
+Media de glucosa (mg/dL),Mediana,78.0,-4.839466112329349

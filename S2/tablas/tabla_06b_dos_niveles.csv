@@ -1,0 +1,5 @@
+tamano_poblacion,modelo,casos_media,desviacion,ic_inferior,ic_superior,ancho_banda,probabilidad_supera_17_pct
+1000,Parámetros fijos,152.0764,11.424255529418105,130.0,175.0,45.0,0.0551
+1000,Parámetros con incertidumbre,152.0737,12.555095832096836,128.0,177.0,49.0,0.0735
+5000,Parámetros fijos,759.8733,25.372402783187468,711.0,809.0,98.0,0.0002
+5000,Parámetros con incertidumbre,760.9445,37.50816852394425,688.0,835.0,147.0,0.009

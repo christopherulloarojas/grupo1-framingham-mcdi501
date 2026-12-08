@@ -1,0 +1,5 @@
+prueba,estadistico,observado,minimo_azar,maximo_azar,permutaciones_extremas,p_permutacion,p_parametrico_s1,metodo_s1,concordancia
+1. Presión sistólica vs CHD,Diferencia de medias (mmHg),13.28517724502882,-3.466060584065218,3.5852611495349436,0,9.999000099990002e-05,1.2096163396951797e-30,t de Welch,Misma decisión (se rechaza H0)
+1. Presión sistólica vs CHD (t de Welch),t de Welch (estudentizada),12.015100860431476,-4.054673544276443,3.5611631443832006,0,9.999000099990002e-05,1.2096163396951797e-30,t de Welch,Misma decisión (se rechaza H0)
+2. Hipertensión vs CHD,χ² con corrección de Yates,132.61099703660688,0.0,16.9184503283291,0,9.999000099990002e-05,1.0998229381834028e-30,χ² de independencia,Misma decisión (se rechaza H0)
+Complemento. Tabaco vs CHD,χ² con corrección de Yates,1.497705652757576,0.0,17.373763209653113,2112,0.21127887211278873,0.2210247224594497,χ² de independencia,Misma decisión (no se rechaza H0)

@@ -1,0 +1,15 @@
+,valor
+proporcion_hipertension_s1,0.31052383199622463
+riesgo_hipertensos_s1,0.24696048632218845
+riesgo_no_hipertensos_s1,0.10917180013689254
+tasa_teorica,0.15195847097687587
+tasa_observada_s1,0.1519584709768759
+tasa_media_simulada,0.15186419999999998
+error_estandar_monte_carlo,0.00011258242898575088
+desviacion_casos,11.258242898575086
+casos_media,151.8642
+casos_percentil_2_5,130.0
+casos_percentil_97_5,174.0
+casos_percentil_99,179.0
+probabilidad_supera_170,0.0519
+error_probabilidad,0.0022182513383293607

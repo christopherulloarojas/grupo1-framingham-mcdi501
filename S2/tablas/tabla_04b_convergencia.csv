@@ -1,0 +1,7 @@
+diagnostico,valor,criterio
+Desviación de los casos en la piloto (1.000 iteraciones),11.74175539771715,Insumo para n
+"Iteraciones necesarias para ±0,5 casos",2119.0,Usamos 10.000
+Error estándar de Monte Carlo (casos),0.11258242898575085,"< 0,5 casos"
+Pendiente del log(error) frente a log(n),-0.498922569407714,"≈ −0,5"
+z de Geweke (primer 10 % vs último 50 %),0.822826360908768,"|z| < 1,96"
+Rango de las medias en 5 semillas (casos),0.2785000000000082,"< 0,44"
