@@ -1,0 +1,11 @@
+,valor
+media_completa,81.96675324675324
+media_recortada_5,79.4405654933641
+media_winsorizada_1_99,81.13650909090907
+media_sin_1_superior,80.13067436368408
+mediana,78.0
+error_estandar_jackknife,0.3861503351778879
+error_estandar_clasico_s1,0.3861503351778817
+glucosa_mas_influyente,394.0
+cambio_media_al_quitarla,0.0810686533523608
+personas_sobre_200_mg_dl,34.0
