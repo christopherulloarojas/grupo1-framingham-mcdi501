@@ -1,8 +1,9 @@
-# Versiones con las que se ejecutó el notebook (compatibles con Python 3.10 a 3.13)
+# Versiones con las que se ejecutaron los cuadernos (compatibles con Python 3.10 a 3.13)
 numpy==2.2.6
 pandas==2.2.3
 scipy==1.15.3
 statsmodels==0.14.4
 matplotlib==3.10.3
 seaborn==0.13.2
+scikit-learn==1.6.1
 jupyter==1.1.1
