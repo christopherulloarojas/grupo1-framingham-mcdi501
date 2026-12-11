@@ -58,8 +58,7 @@ base docente del NHLBI. El archivo está en `data/` y lo usan los cuadernos de l
 │   │   ├── resultados_S3.csv               # cifras principales del modelo final
 │   │   └── resultados_S3.md
 │   └── informe/
-│       ├── Sumativa3_Grupo_Framingham.pdf  # informe final integrado (S1, S2 y S3)
-│       └── Sumativa3_Grupo_Framingham.docx
+│       └── Sumativa3_Grupo_Framingham.pdf  # informe final integrado (S1, S2 y S3)
 ├── requirements.txt
 └── README.md
 ```
