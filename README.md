@@ -7,15 +7,17 @@ Docente: Jean Paul Maidana González.
 
 - **Sumativa 1 (Fase 2):** análisis exploratorio e inferencial. Carpeta `S1/`.
 - **Sumativa 2 (Fase 3):** validación, simulación y remuestreo de los resultados de la S1. Carpeta `S2/`.
+- **Sumativa 3 (Fase 4):** imputación de faltantes, regresión logística y bootstrap del modelo, usando los resultados
+  de la S1 y la S2. Carpeta `S3/`.
 
 ## Integrantes
 
-| Integrante | Aporte en la Sumativa 1 | Aporte en la Sumativa 2 |
-|---|---|---|
-| Christopher Ulloa | Estructura del repositorio, configuración y carga de datos, conclusiones e integración del informe | Simulación Monte Carlo (sección 4), README y pull request final |
-| Brian Cerda | Preparación de datos: diccionario, faltantes, duplicados, inconsistencias, atípicos y reporte de calidad | Reorganización del repositorio en `S1/` y `S2/` y análisis de robustez (sección 5) |
-| Kattia Espinoza | Análisis exploratorio: estadística descriptiva, distribuciones, correlaciones y análisis bivariado | Configuración y bootstrap (secciones 0 y 1), reporte de resultados validados y conclusión (secciones 6 y 7) |
-| Karla Martínez | Inferencia: estimación con intervalos de confianza y pruebas de hipótesis | Permutaciones y correlaciones (secciones 2 y 3) e informe técnico |
+| Integrante | Aporte en la Sumativa 1 | Aporte en la Sumativa 2 | Aporte en la Sumativa 3 |
+|---|---|---|---|
+| Christopher Ulloa | Estructura del repositorio, configuración y carga de datos, conclusiones e integración del informe | Simulación Monte Carlo (sección 4), README y pull request final | Impacto de la imputación (Parte 3), conclusiones integradas, exportación de resultados, informe final, README y pull request final |
+| Brian Cerda | Preparación de datos: diccionario, faltantes, duplicados, inconsistencias, atípicos y reporte de calidad | Reorganización del repositorio en `S1/` y `S2/` y análisis de robustez (sección 5) | Configuración e insumos de la S1 y la S2 (sección 0) e imputación por regresión con comparación de estrategias (Parte 1) |
+| Kattia Espinoza | Análisis exploratorio: estadística descriptiva, distribuciones, correlaciones y análisis bivariado | Configuración y bootstrap (secciones 0 y 1), reporte de resultados validados y conclusión (secciones 6 y 7) | Preparación de datos, ponderación de clases, elección de la presión por VIF y tres modelos logísticos (secciones 2.1 y 2.2) |
+| Karla Martínez | Inferencia: estimación con intervalos de confianza y pruebas de hipótesis | Permutaciones y correlaciones (secciones 2 y 3) e informe técnico | Bootstrap del modelo final, diagnóstico de supuestos y desempeño predictivo (secciones 2.3 a 2.5) |
 
 ## Problema
 
@@ -26,7 +28,7 @@ coronaria (CHD) en los próximos 10 años, de modo de decidir a quién priorizar
 
 *Logistic regression To predict heart disease* (Kaggle, 2019), basado en el estudio cardiovascular de Framingham:
 4.238 personas y 16 variables. Las definiciones de las variables se contrastaron con la documentación oficial de la
-base docente del NHLBI. El archivo está en `data/` y lo usan los cuadernos de ambas sumativas.
+base docente del NHLBI. El archivo está en `data/` y lo usan los cuadernos de las tres sumativas.
 
 ## Estructura del repositorio
 
@@ -48,6 +50,16 @@ base docente del NHLBI. El archivo está en `data/` y lo usan los cuadernos de a
 │   │   └── resultados_validados_S2.md      # el mismo reporte con recomendaciones, legible en GitHub
 │   └── informe/
 │       └── Sumativa2_Grupo_Framingham.pdf  # informe técnico de la S2 
+├── S3/
+│   ├── Sumativa3_Framingham_Codigo.ipynb   # imputación, regresión logística, bootstrap y diagnóstico
+│   ├── figuras/                            # figuras de la S3
+│   ├── tablas/                             # tablas de la S3 (CSV)
+│   ├── resultados/
+│   │   ├── resultados_S3.csv               # cifras principales del modelo final
+│   │   └── resultados_S3.md
+│   └── informe/
+│       ├── Sumativa3_Grupo_Framingham.pdf  # informe final integrado (S1, S2 y S3)
+│       └── Sumativa3_Grupo_Framingham.docx
 ├── requirements.txt
 └── README.md
 ```
@@ -61,16 +73,17 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-Luego abrir el cuaderno dentro de su carpeta (`S1/` o `S2/`) y ejecutar todas las celdas con
+Luego abrir el cuaderno dentro de su carpeta (`S1/`, `S2/` o `S3/`) y ejecutar todas las celdas con
 *Kernel → Restart & Run All*. Cada cuaderno se ejecuta desde su propia carpeta: lee los datos desde `../data/` y
 regenera sus carpetas de figuras y tablas.
 
-La S2 usa las tablas que exporta la S1 (`S1/tablas/`), que ya vienen en el repositorio. Si se modifica la S1, hay que
-ejecutarla primero y luego la S2.
+La S2 usa las tablas que exporta la S1 (`S1/tablas/`), y la S3 usa las de la S1 y los resultados validados de la S2
+(`S2/resultados/` y `S2/tablas/`). Todas ya vienen en el repositorio. Si se modifica una fase, hay que ejecutar las
+siguientes en orden.
 
 `requirements.txt` fija las versiones exactas con las que se ejecutaron los cuadernos, compatibles con Python 3.10 a
-3.13. Ambos usan la semilla 42, por lo que cualquier ejecución entrega las mismas cifras. El cuaderno de la S1 tarda
-unos segundos y el de la S2 tarda menos de un minuto.
+3.13. Los tres usan la semilla 42, por lo que cualquier ejecución entrega las mismas cifras. El cuaderno de la S1 tarda
+unos segundos, el de la S2 menos de un minuto y el de la S3 unos tres minutos.
 
 ## Sumativa 1
 
@@ -140,3 +153,57 @@ versión anterior del código quedó comentada para mantener la trazabilidad.
 El detalle de cada resultado, su estado (robusto o con cautela) y la recomendación para la S3 está en
 `S2/resultados/resultados_validados_S2.csv` y en su versión legible `resultados_validados_S2.md`. El informe técnico
 está en `S2/informe/` (7 páginas de cuerpo, más portada, índice y anexos).
+
+## Sumativa 3
+
+### Contenido del notebook
+
+0. Configuración, datos y lectura de los insumos de la S1 (faltantes, matriz de correlaciones, atípicos) y de la S2
+   (resultados validados y correlaciones estables)
+1. Datos faltantes: resumen y mecanismo (MCAR o MAR) de cada variable, partición 70/30 estratificada antes de imputar,
+   imputación por regresión con predictores de la matriz de la S1 priorizando las correlaciones robustas de la S2,
+   verificación de supuestos y comparación de tres estrategias (eliminación, mediana y regresión)
+2. Regresión logística: preparación (ponderación de clases, VIF de las presiones, atípicos, codificación y
+   estandarización); tres modelos (M1 con las variables validadas, M2 *stepwise* según AIC con su trayectoria de AIC
+   y BIC, y M3 reducido por BIC) comparados con AUC de prueba, validación cruzada de 5 particiones y bootstrap pareado;
+   bootstrap de 10.000 réplicas de los coeficientes y OR del mejor modelo (percentil y BCa contra Wald); diagnóstico
+   (VIF, Box-Tidwell, Cook, residuos de Pearson, residuos agrupados y Hosmer-Lemeshow); y desempeño con matrices de
+   confusión en entrenamiento y prueba, efecto de la ponderación y priorización. Como en el ejemplo del curso, la
+   inferencia usa el ajuste sin ponderar (máxima verosimilitud) y la clasificación usa el ajuste ponderado; una tabla
+   compara los OR de ambos ajustes (en el modelo final cambian 4,5 % o menos)
+3. Impacto de la imputación: el modelo final ajustado con las tres estrategias
+4. Conclusiones integradas S1 → S2 → S3 y recomendaciones para la decisión
+5. Exportación de resultados
+
+### Devolución del docente en la S2 y cómo se aplicó
+
+| Indicación | Aplicación |
+|---|---|
+| Partición 70/30 estratificada por CHD | Sección 1.2.1, antes de imputar |
+| Revisar el VIF y quedarse con una presión | VIF de la sistólica 3,62 con las tres juntas; la sistólica queda como única presión continua (2.1.3) |
+| Tratar los 388 faltantes de la glucosa | Regresión de log(glucosa) con diabetes, edad, sistólica, frecuencia cardíaca y sexo, comparada con eliminación y mediana (1.2, 1.3 y Parte 3) |
+| Ponderar las clases (peso cercano a 3,3) | Pesos balanceados: 3,29 para los casos y 0,59 para los no casos, usados para clasificar (2.1.2 y 2.5) |
+| Tres logísticas: validadas, stepwise AIC y reducida | M1: edad, sistólica e hipertensión; M2: stepwise AIC; M3: reducido por BIC (2.2) |
+| Matriz de confusión, sensibilidad y AUC | Secciones 2.2 (con validación cruzada) y 2.5 |
+| OR y bootstrap de los coeficientes del mejor modelo | Secciones 2.2 y 2.3 |
+
+### Principales resultados
+
+- La falta de glucosa depende del sexo y de la diabetes (MAR). La imputación por regresión conserva todas las filas y es
+  la que mejor mantiene las correlaciones de la S1; la eliminación pierde el 14 % de las filas.
+- La imputación encoge la dispersión de la glucosa imputada en 68 %, una limitación que declaramos.
+- En M1 la hipertensión no aporta una vez incluida la sistólica (OR 1,27, IC 0,95 a 1,70, p = 0,11).
+- Modelo final (M3, menor BIC entre 16.384 modelos y mínimo de la trayectoria del *stepwise*): edad, sexo, cigarrillos
+  por día, presión sistólica y log(glucosa). OR de 2,03 por 10 años de edad, 1,51 para hombres, 1,20 por 10 mmHg, 1,28
+  por 10 cigarrillos y 1,79 por duplicar la glucosa.
+- AUC de prueba 0,701 (IC bootstrap 0,663 a 0,739) y de validación cruzada 0,735 ± 0,012; mejor que M1 e igual que M2
+  con tres variables menos. La ponderación sube la sensibilidad de prueba de 5 % a 59 % sin cambiar la AUC. Priorizar
+  al 20 % de mayor riesgo cubre el 38 % de los casos futuros, contra 34 % si se prioriza solo por edad o solo por
+  presión sistólica.
+- Los cinco OR son estables en el bootstrap (percentil y BCa coinciden con Wald); en M2 el colesterol y el
+  medicamento para la presión resultan inestables.
+- La estrategia de imputación no cambia las conclusiones: AUC de 0,705, 0,704 y 0,704 sobre el mismo grupo de prueba.
+
+Las cifras principales están en `S3/resultados/resultados_S3.md`. El informe final integrado está en `S3/informe/`
+(10 páginas de cuerpo con 9 figuras y la estructura del informe de ejemplo del curso, más portada, índice y anexos A a C con el
+respaldo de cada decisión).
