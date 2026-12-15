@@ -10,6 +10,8 @@ Docente: Jean Paul Maidana González.
 - **Sumativa 3 (Fase 4):** imputación de faltantes, regresión logística y bootstrap del modelo, usando los resultados
   de la S1 y la S2. Carpeta `S3/`.
 
+**Video de la presentación de la S3:** [ver en Microsoft Stream](https://uandresbelloedu-my.sharepoint.com/:v:/g/personal/b_cerdamella_uandresbello_edu/IQDs9O3cbMGAS5epQIlywNZnAThBzF_UvwQZVrg6t0p6xLI?e=8gysPm)
+
 ## Integrantes
 
 | Integrante | Aporte en la Sumativa 1 | Aporte en la Sumativa 2 | Aporte en la Sumativa 3 |
@@ -186,6 +188,15 @@ está en `S2/informe/` (7 páginas de cuerpo, más portada, índice y anexos).
 | Matriz de confusión, sensibilidad y AUC | Secciones 2.2 (con validación cruzada) y 2.5 |
 | OR y bootstrap de los coeficientes del mejor modelo | Secciones 2.2 y 2.3 |
 
+### Devolución del docente en la Formativa 2 y cómo se aplicó
+
+| Indicación | Aplicación |
+|---|---|
+| Citar en el texto a Efron (1987), Efron y Tibshirani (1993), Harrell (2015) y Hosmer et al. (2013) | Citados donde se usan el BCa, el bootstrap, el optimismo de la AUC, los casos por variable y Hosmer-Lemeshow, en el notebook y en el informe |
+| Justificar el peso de 3,29 y el VIF de 3,62 con el cálculo propio | Peso n / (2 · n_clase) = 2.966 / (2 · 451); VIF de la tabla de presiones (2.1.2 y 2.1.3) |
+| Árboles y *gradient boosting* solo como trabajo futuro | Trabajo futuro dentro del curso: imputación múltiple, términos no lineales en la logística, sumar el HDL y los antecedentes familiares y recalibrar (sección 4) |
+| Enlace del video en el informe y en el README | Sección 5 del informe y este README |
+
 ### Principales resultados
 
 - La falta de glucosa depende del sexo y de la diabetes (MAR). La imputación por regresión conserva todas las filas y es
@@ -204,5 +215,7 @@ está en `S2/informe/` (7 páginas de cuerpo, más portada, índice y anexos).
 - La estrategia de imputación no cambia las conclusiones: AUC de 0,705, 0,704 y 0,704 sobre el mismo grupo de prueba.
 
 Las cifras principales están en `S3/resultados/resultados_S3.md`. El informe final integrado está en `S3/informe/`
-(10 páginas de cuerpo con 9 figuras y la estructura del informe de ejemplo del curso, más portada, índice y anexos A a C con el
-respaldo de cada decisión).
+(10 páginas de cuerpo con 9 figuras y la estructura del informe de ejemplo del curso, más portada, índice y anexos A a D con el
+respaldo de cada decisión y el trabajo colaborativo en GitHub). El video de la presentación está en
+[Microsoft Stream](https://uandresbelloedu-my.sharepoint.com/:v:/g/personal/b_cerdamella_uandresbello_edu/IQDs9O3cbMGAS5epQIlywNZnAThBzF_UvwQZVrg6t0p6xLI?e=8gysPm).
+
